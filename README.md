@@ -6,10 +6,7 @@ data pipelines and analytics you can reproduce from raw inputs.
 [![Email](https://img.shields.io/badge/email-vevdokimovm3%40proton.me-2b2d42?style=flat-square)](mailto:vevdokimovm3@proton.me)
 [![Telegram](https://img.shields.io/badge/telegram-vmevdokimov-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/vmevdokimov)
 
-<!-- LinkedIn — основной канал зарубежного найма (migration-2year-plan §1 п.5),
-     профиль пока не заведён. Появится — добавить бейдж сюда:
-[![LinkedIn](https://img.shields.io/badge/linkedin-in%2FПРОФИЛЬ-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/ПРОФИЛЬ)
--->
+[![LinkedIn](https://img.shields.io/badge/linkedin-in%2Fvmevdokimov-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vmevdokimov/)
 
 ---
 
