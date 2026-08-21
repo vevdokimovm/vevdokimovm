@@ -26,10 +26,17 @@ data pipelines and analytics you can reproduce from raw inputs.
 
 | Project | What it is |
 |---|---|
-| **[finpilot](https://github.com/vevdokimovm/finpilot)** | Decision-support system for personal finance: allocates free cash flow across debt, reserve and goals. FastAPI + PostgreSQL, mathematical decision model. My BSc thesis, defended at NUST MISIS. |
+| **[finpilot](https://github.com/vevdokimovm/finpilot)** | Decision-support system for personal finance: allocates free cash flow across debt, reserve and goals. FastAPI + PostgreSQL, explainable decision model. My BSc thesis, defended at NUST MISIS. |
+| **[game-analytics-engine](https://github.com/vevdokimovm/game-analytics-engine)** | A domain-pluggable engine for competitive-play analysis. A game plugs in through a six-point contract; percentiles, Wilson intervals and meta drift above it know nothing about the game. Adapters: Dota 2, chess. |
+| **[claude-usage](https://github.com/vevdokimovm/claude-usage)** | Where your Claude Code budget actually goes: context growth, cost per turn by context bucket, cache write split, machine-readable limit resets. Reads local session logs; three format traps documented and tested. |
+| **[algorithms-site](https://github.com/vevdokimovm/algorithms-site)** | Algorithms explained the way I wanted them at sixteen: idea → interactive visualisation → the three places it actually breaks → a task with a checker. Single HTML file. |
 | **[vk-graph](https://github.com/vevdokimovm/vk-graph)** | 3D visualisation of a VK friend graph — FastAPI backend, interactive frontend, JSON and GraphML export. |
-| **[bron-kerbosch](https://github.com/vevdokimovm/bron-kerbosch)** | Bron–Kerbosch maximal-clique search: baseline and pivot-optimised versions, with a comparison of both. |
-| **[health-report-generator](https://github.com/vevdokimovm/health-report-generator)** | Health-metrics collection and personal report generation. Clean architecture, Docker, Poetry. |
+| **[salvation](https://github.com/vevdokimovm/salvation)** | Christian practice journal: eight sections with scripture-based self-check questions. Counts what was done, never scores who you are. Single HTML file, no build. |
+
+Also public: **[bron-kerbosch](https://github.com/vevdokimovm/bron-kerbosch)**
+(maximal-clique search, baseline vs pivot-optimised) and
+**[health-report-generator](https://github.com/vevdokimovm/health-report-generator)**
+(health metrics, clean architecture, Docker).
 
 ---
 
@@ -63,13 +70,13 @@ linear algebra, complex analysis, differential equations, probability and statis
 
 ## Currently building
 
-- **Game analytics engine** — a domain-pluggable engine for competitive-play analysis.
-  A domain plugs in by supplying six things: a unit of play, an actor, a choice entity,
-  per-unit metrics, a reference population and a rules version. Everything above that —
-  percentiles, confidence intervals, meta drift, style profiling — is domain-agnostic.
-  First adapters: Dota 2 (OpenDota) and chess (Lichess).
-- **An algorithms site** — theory, visualisations and a practice track.
-  The resource I wanted as a teenager and could not find.
+- **A research engine** — the scientific method as a product: hypothesis, design of
+  experiment, control, pre-registration, independent review. The game analytics engine
+  turned out to be one instance of it; the open question is whether the general case
+  holds for a third domain without special cases. Written down as a skeleton with an
+  exit criterion, not started as code — abstractions are extracted from the second and
+  third case, never designed before the first.
+- **Snapshot history for claude-usage** — cost trends across weeks, not single sessions.
 
 ---
 
