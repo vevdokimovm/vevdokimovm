@@ -5,8 +5,20 @@ data pipelines and analytics you can reproduce from raw inputs.
 
 [![Email](https://img.shields.io/badge/email-vevdokimovm3%40proton.me-2b2d42?style=flat-square)](mailto:vevdokimovm3@proton.me)
 [![Telegram](https://img.shields.io/badge/telegram-vmevdokimov-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/vmevdokimov)
-
 [![LinkedIn](https://img.shields.io/badge/linkedin-in%2Fvmevdokimov-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vmevdokimov/)
+
+<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
@@ -33,16 +45,11 @@ data pipelines and analytics you can reproduce from raw inputs.
 | **[vk-graph](https://github.com/vevdokimovm/vk-graph)** | 3D visualisation of a VK friend graph — FastAPI backend, interactive frontend, JSON and GraphML export. |
 | **[salvation](https://github.com/vevdokimovm/salvation)** | Christian practice journal: eight sections with scripture-based self-check questions. Counts what was done, never scores who you are. Single HTML file, no build. |
 
-Also public: **[bron-kerbosch](https://github.com/vevdokimovm/bron-kerbosch)**
-(maximal-clique search, baseline vs pivot-optimised) and
-**[health-report-generator](https://github.com/vevdokimovm/health-report-generator)**
-(health metrics, clean architecture, Docker).
-
 ---
 
 ## Background
 
-**BSc, Computer Science and Engineering** — NUST MISIS, Moscow (2022–2026).
+**BSc, Computer Science and Engineering** — NUST MISIS, Moscow (2022–2026), defended.
 Before that: **Applied Mathematics and Informatics, MEPhI** (2019–2022) — analysis,
 linear algebra, complex analysis, differential equations, probability and statistics.
 
@@ -55,15 +62,19 @@ linear algebra, complex analysis, differential equations, probability and statis
 - **A. A. Bochvar Academic Competition** (NUST MISIS): submitted project report,
   abstracts and presentations in Russian and English.
 - **Internship — VK Education** (summer 2025): chat-bot development for a VK community.
+- **Currently:** applying for a Master's in Computer Engineering at NUST MISIS —
+  enrollment consent submitted, position within the budget quota.
 
 ---
 
 ## Stack
 
-**Languages:** Python · SQL · C++ (academic) · JavaScript
-**Backend:** FastAPI · SQLAlchemy · PostgreSQL · SQLite
-**Data:** pandas · NumPy · matplotlib · statistical modelling (Wilson intervals, Elo, regression)
-**Tooling:** Docker · Poetry · pytest · Git · Linux/macOS
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Poetry](https://img.shields.io/badge/Poetry-60A5FA?style=flat-square&logo=poetry&logoColor=white)
+
+**Data & methods:** statistical modelling — Wilson intervals, Elo, regression · matplotlib
 **Practices:** reproducible pipelines · regression test suites · design records (ADR) · post-mortems
 
 ---
