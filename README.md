@@ -99,11 +99,3 @@ linear algebra, complex analysis, differential equations, probability and statis
 Russian — native · English — working proficiency, preparing for IELTS Academic.
 
 Open to backend and data roles, including relocation.
-
-## Структура
-
-<!-- STRUCTURE:AUTO:START -->
-| Папка | Файлов | Что внутри |
-|---|---|---|
-| `reports/` | 2 | TODO — заполнить вручную |
-<!-- STRUCTURE:AUTO:END -->
