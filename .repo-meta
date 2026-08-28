@@ -1,3 +1,3 @@
 description=Публичный профиль GitHub: backend/data engineer, decision-support системы и воспроизводимая аналитика на Python/FastAPI/PostgreSQL. Витрина для международного найма.
 topics=github-profile,portfolio,backend,python,fastapi,showcase,public
-private=true
+private=false
