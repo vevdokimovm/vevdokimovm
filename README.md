@@ -39,11 +39,12 @@ data pipelines and analytics you can reproduce from raw inputs.
 | Project | What it is |
 |---|---|
 | **[finpilot](https://github.com/vevdokimovm/finpilot)** | Decision-support system for personal finance: allocates free cash flow across debt, reserve and goals. FastAPI + PostgreSQL, explainable decision model. My BSc thesis, defended at NUST MISIS. |
-| **[game-analytics-engine](https://github.com/vevdokimovm/game-analytics-engine)** | A domain-pluggable engine for competitive-play analysis. A game plugs in through a six-point contract; percentiles, Wilson intervals and meta drift above it know nothing about the game. Adapters: Dota 2, chess. |
-| **[claude-usage](https://github.com/vevdokimovm/claude-usage)** | Where your Claude Code budget actually goes: context growth, cost per turn by context bucket, cache write split, machine-readable limit resets. Reads local session logs; three format traps documented and tested. |
-| **[algorithms-site](https://github.com/vevdokimovm/algorithms-site)** | Algorithms explained the way I wanted them at sixteen: idea → interactive visualisation → the three places it actually breaks → a task with a checker. Single HTML file. |
+| **[game-analytics-engine](https://github.com/vevdokimovm/game-analytics-engine)** | Domain-pluggable engine for competitive-play analysis — games plug in via a six-point contract: percentiles, Wilson intervals, meta drift. Adapters: Dota 2, chess. Response caching and snapshot/drift history over time. |
+| **[claude-usage](https://github.com/vevdokimovm/claude-usage)** | Where your Claude Code budget actually goes: context growth, cost per turn, cache-write split, machine-readable limit resets. Local session logs only. CSV export, session-history snapshots. |
+| **[algorithms-site](https://github.com/vevdokimovm/algorithms-site)** | Algorithms explained the way I wanted them at sixteen: idea → interactive visualisation → the three places it actually breaks → a task with a checker. Single HTML file, light/dark theme. |
 | **[vk-graph](https://github.com/vevdokimovm/vk-graph)** | 3D visualisation of a VK friend graph — FastAPI backend, interactive frontend, JSON and GraphML export. |
 | **[salvation](https://github.com/vevdokimovm/salvation)** | Christian practice journal: eight sections with scripture-based self-check questions. Counts what was done, never scores who you are. Single HTML file, no build. |
+| **[vevdokimovm.github.io](https://vevdokimovm.github.io/)** | Role-switching résumé site (backend / analyst / DevOps / C++), two languages, print gives a ready résumé for the selected role. Content lives in one JSON, no code changes needed. |
 
 ---
 
@@ -87,7 +88,9 @@ linear algebra, complex analysis, differential equations, probability and statis
   holds for a third domain without special cases. Written down as a skeleton with an
   exit criterion, not started as code — abstractions are extracted from the second and
   third case, never designed before the first.
-- **Snapshot history for claude-usage** — cost trends across weeks, not single sessions.
+- **A third domain adapter for game-analytics-engine** — the six-point contract has
+  held for two very different games (Dota 2, chess); a third is the actual test of
+  whether the abstraction is real or just convenient for two data points.
 
 ---
 
@@ -96,3 +99,11 @@ linear algebra, complex analysis, differential equations, probability and statis
 Russian — native · English — working proficiency, preparing for IELTS Academic.
 
 Open to backend and data roles, including relocation.
+
+## Структура
+
+<!-- STRUCTURE:AUTO:START -->
+| Папка | Файлов | Что внутри |
+|---|---|---|
+| `reports/` | 2 | TODO — заполнить вручную |
+<!-- STRUCTURE:AUTO:END -->
