@@ -1,10 +1,5 @@
 # Vasilii Evdokimov
 
-<!-- STATUS -->
-> **Сейчас:** `v1.1.2` · 2026-08-29 · Пересборка: архив содержал устаревший канон
-> где стоим — [`WATCHLOG.md`](WATCHLOG.md) §0.
-<!-- /STATUS -->
-
 **Backend & data engineer.** Python, FastAPI, PostgreSQL — decision-support systems,
 data pipelines and analytics you can reproduce from raw inputs.
 
@@ -26,16 +21,6 @@ data pipelines and analytics you can reproduce from raw inputs.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
-
-## Что это и зачем
-
-Публичный GitHub-профиль (репозиторий `vevdokimovm/vevdokimovm`, спецрепа, README которой
-GitHub показывает на странице профиля). Витрина человека для международного найма —
-не портфолио проектов (это `vevdokimovm.github.io`) и не стратегия трудоустройства
-(это `career`, приватная). Обновлена и опубликована 25.08.2026 по прямому запросу
-владельца, образец — референс `mdportnov.pdf`.
-
-_Перенесено из [`MANIFEST.md`](MANIFEST.md) §1 — единственного места, где это написано человеком._
 
 ## What I actually do
 
@@ -114,13 +99,3 @@ linear algebra, complex analysis, differential equations, probability and statis
 Russian — native · English — working proficiency, preparing for IELTS Academic.
 
 Open to backend and data roles, including relocation.
-
-## Структура
-
-<!-- STRUCTURE:AUTO:START -->
-| Папка | Файлов | Что внутри по существу |
-|---|---|---|
-| [`reports/`](reports/) | 2 | Ревизия репы — 26.08.2026 |
-
-_Столбец «что внутри» собран из `MANIFEST.md` §3, где он есть, иначе из заголовков самих файлов. Ничего не сочинено: где описания нет — так и написано._
-<!-- STRUCTURE:AUTO:END -->
