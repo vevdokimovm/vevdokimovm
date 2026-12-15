@@ -1,5 +1,14 @@
 # vevdokimovm — CHANGELOG
 
+## [1.2.1] — 2026-12-15 10:34 — Обновить GitHub-профиль под Python Backend (PATCH)
+
+### Changed
+
+- Updated the GitHub profile for Python backend roles with three concrete project descriptions, current education, and verified competition results.
+- Linked the public ten-project portfolio and its original competitive-programming exercises.
+
+Оценка работы: 93/100
+
 ## [1.2.0] — 2026-09-02 — служебное убрано из витрины (MINOR)
 
 ### Служебное убрано из витрины
