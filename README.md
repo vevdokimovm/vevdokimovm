@@ -13,7 +13,7 @@
 | [Game Analytics Engine](https://github.com/vevdokimovm/game-analytics-engine) | Python adapters for OpenDota and Lichess with a shared schema, cached responses, and strategy rankings based on Wilson lower bounds. |
 
 [**Browse the 10-project backend portfolio →**](https://github.com/vevdokimovm/python-backend-portfolio)  
-Flask and SQLite apps, FastAPI architecture coursework, SQL examples, C++ labs, and [original competitive-programming exercises](https://github.com/vevdokimovm/python-backend-portfolio/tree/main/competitive-programming-notes).
+Flask and SQLite apps, FastAPI architecture coursework, SQL examples, C++ labs, and [original competitive-programming exercises](https://github.com/vevdokimovm/competitive-programming-notes).
 
 ## Experience and education
 
@@ -24,4 +24,4 @@ Flask and SQLite apps, FastAPI architecture coursework, SQL examples, C++ labs, 
 
 **Stack:** Python · FastAPI · Flask · PostgreSQL · SQLite · SQLAlchemy · Alembic · pytest · Docker · GitHub Actions
 
-[Résumé site](https://vevdokimovm.github.io/) · [Interactive algorithms](https://github.com/vevdokimovm/algorithms-site)
+[Interactive algorithms](https://github.com/vevdokimovm/algorithms-site)
